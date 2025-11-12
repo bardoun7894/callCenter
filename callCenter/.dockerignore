@@ -1,0 +1,9 @@
+.env
+.env.*
+*.pyc
+__pycache__
+*.log
+logs/
+.git
+.gitignore
+README.md
